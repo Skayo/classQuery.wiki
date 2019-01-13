@@ -20,7 +20,7 @@ So you might be asking: "When I add the class 'is-active' to an element, classQu
 That's because with a hyphen (-), you actually separate all the classes you want to add (so `addClass-test-test2` adds the classes `test` and `test2` to an element).  
 So how to prevent that?    
 -> That's where "external arguments" come in!  
-To tell the library that you are using external arguments on an element, just write `--` instead of the `addClass`.  
+To tell the library that you are using external arguments on an element, just write `--` instead of the `testClass`.  
 Now the library uses your external arguments, instead of the arguments directly in the classQuery.  
 To set an external argument, you need to add a custom attribute to the element.  
 In this case: `data-classes`.
