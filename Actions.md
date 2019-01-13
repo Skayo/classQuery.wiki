@@ -33,7 +33,7 @@ This does the same as before, but now uses external arguments.
 
 ## Limitations
 
-- It is currently not possible to have for example two 'addClass'-actions that use external arguments on one element. The reason for this is because you can't set two different `data-classes=""` on one element. Of course, if all classQueries with an 'addClass'-action use the same classes, it would still work.
+- It is currently not possible to have for example two 'addClass'-actions that use external arguments on one element. The reason for this is because you can't set two different `data-classes=""` (see the documentation to find out the name of the external argument) on one element. Of course, if all classQueries with an 'addClass'-action use the same classes, it would still work.
 
 ## Examples
 
