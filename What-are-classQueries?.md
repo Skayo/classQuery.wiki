@@ -17,16 +17,15 @@ Look [here](Events) for more info!
 ### **ACTION**
 The action that the classQuery fulfills.  
 Example: 'hide'  
-Look [here](Actions) for more info!
-### **SELECTOR**
-The element where the action happens.  
-Example: 'id-someID'    
-Look [here](Selectors) for more info!
-
 The **ACTION**-part is special: It's the most important part of the classQuery, and therefore it needs arguments!  
 Each argument is separated with a minus-sign (-).  
 Example: 'addClass-hidden' <- Adds the class ".hidden"  
 For more info about arguments please look [here](Actions)!
+
+### **SELECTOR**
+The element where the action happens.  
+Example: 'id-someID'    
+Look [here](Selectors) for more info!
 
 ## Examples
 
