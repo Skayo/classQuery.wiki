@@ -6,10 +6,22 @@ classQueries always consist of 4 parts.
 Each part is separated with an underscore (_).
 
 These are the different parts:
-- "cq" > An indicator that the class is a classQuery. Always "cq"!
-- **EVENT** > The event that triggers the classQuery. Look [here](Events) for more info! Example: 'click'
-- **ACTION** > The action that the classQuery fulfills. Look [here](Actions) for more info! Example: 'hide'
-- **SELECTOR** > The element where the action happens. Look [here](Selectors) for more info! Example: 'id-someID'
+### "cq"
+An indicator that the class is a classQuery. Always "cq"!
+
+### **EVENT**
+The event that triggers the classQuery.  
+Example: 'click'  
+Look [here](Events) for more info!
+
+### **ACTION**
+The action that the classQuery fulfills.  
+Example: 'hide'  
+Look [here](Actions) for more info!
+### **SELECTOR**
+The element where the action happens.  
+Example: 'id-someID'    
+Look [here](Selectors) for more info!
 
 The **ACTION**-part is special: It's the most important part of the classQuery, and therefore it needs arguments!  
 Each argument is separated with a minus-sign (-).  
