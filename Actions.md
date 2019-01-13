@@ -9,16 +9,16 @@ Let's take an example element with a classQuery:
 <button class="cq_click_addClass-testClass_id-testElement"></button>
 ```  
   
-The `addClass-testClass`-part is the action-part of the classQuery, so let's focus on that.
+The `addClass-testClass`-part is the action-part of the classQuery, so let's focus on that.  
 `addClass` is the "function" or "method" and tells us what happens when the event triggers. Here, the action adds a class to another element.  
 The `testClass`-part is an argument of the action-part and tells us what class to add to the other element.  
 
 Everything clear so far?  
 If not, scream at @Skayo or look at the other examples below.
 
-So you might be asking: "When I add the class 'is-active' to an element, classQuery somehow adds the class 'is' and the class 'active' to it".
-That's because with a hyphen (-), you actually separate all the classes you want to add (so `addClass-test-test2` adds the classes `test` and `test2` to an element).
-So how to prevent that?  
+So you might be asking: "When I add the class 'is-active' to an element, classQuery somehow adds the class 'is' and the class 'active' to it".  
+That's because with a hyphen (-), you actually separate all the classes you want to add (so `addClass-test-test2` adds the classes `test` and `test2` to an element).  
+So how to prevent that?    
 -> That's where "external arguments" come in!  
 To tell the library that you are using external arguments on an element, just write `--` instead of the `addClass`.  
 Now the library uses your external arguments, instead of the arguments directly in the classQuery.  
