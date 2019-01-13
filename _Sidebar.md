@@ -1,5 +1,5 @@
 - **[Home](Home)**
-- **[What are classQueries?](What-are-classQueries%3F)**
+- **[What are classQueries?](What-are-classQueries)**
 - **[Events](Events)**
   - **[non-special events](non-special-events)**
   - **[init](init)**
