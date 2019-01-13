@@ -21,7 +21,7 @@ Look [here](Events) for more info!
 The action that the classQuery fulfills.  
 Example: 'hide'  
 The action-part is special: It's the most important part of the classQuery, and therefore it needs arguments!  
-Each argument is separated with a minus-sign (-).  
+Each argument is separated with a hyphen (-).  
 Example: 'addClass-hidden' <- Adds the class ".hidden"  
 For more info about arguments and actions, look [here](Actions)!
 
