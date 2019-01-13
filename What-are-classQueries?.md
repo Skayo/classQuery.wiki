@@ -1,0 +1,32 @@
+classQueries are basically class-attributes that trigger DOM changes on the page.
+
+## Structure
+
+classQueries always consist of 4 parts.
+Each part is separated with an underscore (_).
+
+These are the different parts:
+- "cq" > An indicator that the class is a classQuery. Always "cq"!
+- **EVENT** > The event that triggers the classQuery. Look [here](Events) for more info! Example: 'click'
+- **ACTION** > The action that the classQuery fulfills. Look [here](Actions) for more info! Example: 'hide'
+- **SELECTOR** > The element where the action happens. Look [here](Selectors) for more info! Example: 'id-someID'
+
+The **ACTION**-part is special: It's the most important part of the classQuery, an therefore it can contain arguments!
+Each argument is separated with a minus-sign (-).
+For more info about arguments please look [here](Actions)!
+
+## Examples
+
+- Hide an element on button click:
+```html
+<button class="cq_click_hide_id-example">Hide #example</button>
+
+<p id="example">This elements vanishes when you press the button above!</p>
+```
+
+- Add a class to an element when the finished loading:
+```html
+<p class="cq_init_hide_self">This element is never visible!</p>
+```
+
+- More examples coming soon!
