@@ -1,0 +1,14 @@
+- **[Home](Home)**
+- **[What are classQueries?](What-are-classQueries?)**
+- **[Events](Events)**
+  - **[init](init)**
+  - **[non-special events](init)**
+- **[Actions](Actions)**
+  - **[hide](hide)**
+  - **[show](show)**
+- **[Selectors](Selectors)**
+  - **[id](id)**
+  - **[class](class)**
+  - **[name](name)**
+  - **[tag](tag)**
+  - **[self](self)**
