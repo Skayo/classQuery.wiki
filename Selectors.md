@@ -13,7 +13,7 @@ Look at the sub-pages of this page for more info!
 #### The element's id/class/name/...
 For example: 'veryImportantLink'  
 You can also have underscores (_) and minus-sign's (-) here.  
-The script just takes the rest of the classQuery!
+Because this is the last part, the script just takes the rest of the classQuery!
 
 ---
 
