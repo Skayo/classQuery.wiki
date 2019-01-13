@@ -6,6 +6,9 @@ classQueries always consist of 4 parts.
 Each part is separated with an underscore (_).
 
 These are the different parts:
+
+---
+
 #### "cq"
 An indicator that the class is a classQuery. Always "cq"!
 
@@ -26,6 +29,8 @@ For more info about arguments and actions, look [here](Actions)!
 The element where the action happens.  
 Example: 'id-veryImportantLink'    
 Look [here](Selectors) for more info!
+
+---
 
 ## Examples
 
