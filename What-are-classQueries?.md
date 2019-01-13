@@ -46,4 +46,23 @@ Look [here](Selectors) for more info!
 <p class="cq_init_hide_self">This element is never visible!</p>
 ```
 
+- Smoothly scroll to different parts of the website:
+```html
+<a href="#" class="cq_click_scrollIntoView-smooth_id-introduction">Go to introduction</a>
+<a href="#" class="cq_click_scrollIntoView-smooth_id-contact-form">Go to contact form</a>
+<a href="#" class="cq_click_scrollIntoView-smooth_id-members_list">Go to members list</a>
+
+<div id="introduction">
+  <!-- Introduction Content -->
+</div>
+
+<div id="contact-form">
+  <!-- Contact Form -->
+</div>
+
+<div id="members_list">
+  <!-- Members list -->
+</div>
+```
+
 - More examples coming soon!
