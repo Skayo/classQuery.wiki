@@ -5,8 +5,8 @@
   - **[init](init)**
 
 - **[Actions](Actions)**
-  - **[hide](hide)**
   - **[show](show)**
+  - **[hide](hide)**
   - **[addClass](addClass)**
   - **[removeClass](removeClass)**
   - **[toggleClass](toggleClass)**
