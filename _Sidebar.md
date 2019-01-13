@@ -7,6 +7,10 @@
 - **[Actions](Actions)**
   - **[hide](hide)**
   - **[show](show)**
+  - **[addClass](addClass)**
+  - **[removeClass](removeClass)**
+  - **[removeClass](removeClass)**
+  - **[removeClass](removeClass)**
 
 - **[Selectors](Selectors)**
   - **[id](id)**
