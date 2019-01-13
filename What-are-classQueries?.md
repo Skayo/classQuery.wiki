@@ -9,15 +9,15 @@ These are the different parts:
 
 ---
 
-#### "cq"
+#### 1st part - "cq"
 An indicator that the class is a classQuery. Always "cq"!
 
-#### **EVENT**
+#### 2nd part - **EVENT**
 The event that triggers the classQuery.  
 Example: 'click'  
 Look [here](Events) for more info!
 
-#### **ACTION**
+#### 3rd part - **ACTION**
 The action that the classQuery fulfills.  
 Example: 'hide'  
 The action-part is special: It's the most important part of the classQuery, and therefore it needs arguments!  
@@ -25,7 +25,7 @@ Each argument is separated with a minus-sign (-).
 Example: 'addClass-hidden' <- Adds the class ".hidden"  
 For more info about arguments and actions, look [here](Actions)!
 
-#### **SELECTOR**
+#### 4th part - **SELECTOR**
 The element where the action happens.  
 Example: 'id-veryImportantLink'    
 Look [here](Selectors) for more info!
