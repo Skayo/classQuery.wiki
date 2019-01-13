@@ -2,7 +2,7 @@ classQueries are basically class-attributes that trigger DOM changes on the page
 
 ## Structure
 
-classQueries always consist of 4 parts.
+classQueries always consist of 4 parts.  
 Each part is separated with an underscore (_).
 
 These are the different parts:
@@ -11,8 +11,8 @@ These are the different parts:
 - **ACTION** > The action that the classQuery fulfills. Look [here](Actions) for more info! Example: 'hide'
 - **SELECTOR** > The element where the action happens. Look [here](Selectors) for more info! Example: 'id-someID'
 
-The **ACTION**-part is special: It's the most important part of the classQuery, an therefore it can contain arguments!
-Each argument is separated with a minus-sign (-).
+The **ACTION**-part is special: It's the most important part of the classQuery, an therefore it can contain arguments!  
+Each argument is separated with a minus-sign (-).  
 For more info about arguments please look [here](Actions)!
 
 ## Examples
