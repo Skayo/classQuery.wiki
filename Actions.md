@@ -1,4 +1,4 @@
-Actions are the 3rd part of a classQuery and specify what happens when the event gets triggered.
+Actions are the middle part of a classQuery (if you exclude "cq") and specify what happens when the event gets triggered.
 
 ## Structure
 
