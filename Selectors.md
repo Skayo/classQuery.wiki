@@ -23,3 +23,4 @@ Because this is the last part, the script just takes the rest of the classQuery!
 - Select the element with id='very-important-link':  `id-very-important-link`
 - Select all elements with name='skayo':  `name-skayo`
 - Select all links (`<a href="#">link</a>`):  `tag-a`
+- Select the same element where the classQuery is (modify itself): `self`
