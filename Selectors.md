@@ -1,4 +1,4 @@
-Selectors are the last part of a classQuery and specifies the element where the action happens!  
+Selectors are the last part of a classQuery and specify the element where the action happens!  
 
 ## Structure
 
