@@ -20,6 +20,6 @@ Because this is the last part, the script just takes the rest of the classQuery!
 ## Examples
 
 - Select all elements with class='modal':  `class-modal`
-- Select the element with id='veryImportantLink':  `id-veryImportantLink`
+- Select the element with id='very-important-link':  `id-very-important-link`
 - Select all elements with name='skayo':  `name-skayo`
 - Select all links (`<a href="#">link</a>`):  `tag-a`
