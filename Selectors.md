@@ -17,6 +17,10 @@ Because this is the last part, the script just takes the rest of the classQuery!
 
 ---
 
+## Limitations
+
+- It's not possible to have multiple classes/ids/names/... !
+
 ## Examples
 
 - Select all elements with class='modal':  `class-modal`
