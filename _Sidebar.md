@@ -9,8 +9,14 @@
   - **[show](show)**
   - **[addClass](addClass)**
   - **[removeClass](removeClass)**
-  - **[removeClass](removeClass)**
-  - **[removeClass](removeClass)**
+  - **[toggleClass](toggleClass)**
+  - **[setAttribute](setAttribute)**
+  - **[removeAttribute](removeClass)**
+  - **[empty](empty)**
+  - **[duplicate](duplicate)**
+  - **[remove](remove)**
+  - **[scrollIntoView](scrollIntoView)**
+  - **[trigger](trigger)**
 
 - **[Selectors](Selectors)**
   - **[id](id)**
