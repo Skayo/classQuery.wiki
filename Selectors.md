@@ -2,7 +2,7 @@ Selectors are the last part of a classQuery!
 
 ## Structure
 
-They consist of 2 parts, seperated with a minus-sign (-):
+They consist of 2 parts, seperated with a hyphen (-):
 
 ---
 
@@ -12,7 +12,7 @@ Look at the sub-pages of this page for more info!
 
 #### The element's id/class/name/...
 For example: 'veryImportantLink'  
-You can also have underscores (_) and minus-sign's (-) here.  
+You can also have underscores (_) and hyphens (-) here.  
 Because this is the last part, the script just takes the rest of the classQuery!
 
 ---
