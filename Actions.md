@@ -16,8 +16,10 @@ The `testClass`-part is an argument of the action-part and tells us what class t
 Everything clear so far?  
 If not, scream at @Skayo or look at the other examples below.
 
-So you might be asking: "What if I want to add the class 'is-active' to an element?".  
-That's where "external arguments" come in!  
+So you might be asking: "When I add the class 'is-active' to an element, classQuery somehow adds the class 'is' and the class 'active' to it".
+That's because with a hyphen (-), you actually separate all the classes you want to add (so `addClass-test-test2` adds the classes `test` and `test2` to an element).
+So how to prevent that?  
+-> That's where "external arguments" come in!  
 To tell the library that you are using external arguments on an element, just write `--` instead of the `addClass`.  
 Now the library uses your external arguments, instead of the arguments directly in the classQuery.  
 To set an external argument, you need to add a custom attribute to the element.  
