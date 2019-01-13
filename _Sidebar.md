@@ -14,4 +14,4 @@
   - **[name](name)**
   - **[tag](tag)**
   - **[self](self)**
-  - **[self](parent)**
+  - **[parent](parent)**
